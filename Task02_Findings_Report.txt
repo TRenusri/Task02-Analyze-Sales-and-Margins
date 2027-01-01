@@ -1,0 +1,50 @@
+
+TASK 02 – ANALYZE SALES AND MARGINS
+SWYNEX TECHNOLOGIES
+DATA ANALYST INTERNSHIP
+
+1. PROJECT OBJECTIVE
+Analyze retail sales data to understand net sales,
+gross profit, gross margin and return rates.
+
+2. DATA CLEANING SUMMARY
+Original records: 525
+Duplicate records removed: 25
+Accepted records: 483
+Quarantined records: 17
+
+3. OVERALL PERFORMANCE
+Total net sales: 699180.00
+Total cost: 454517.12
+Total gross profit: 244662.88
+Gross margin percentage:
+34.99%
+
+4. MONTHLY FINDINGS
+Highest monthly sales:
+2026-03
+Lowest monthly sales:
+2026-01
+
+5. REGION-WISE FINDINGS
+Highest sales region:
+West
+Lowest sales region:
+South
+
+6. CATEGORY-WISE FINDINGS
+Highest gross profit category:
+Home
+Lowest gross profit category:
+Accessories
+
+7. KEY BUSINESS INSIGHTS
+- March recorded the highest monthly net sales.
+- West recorded the highest regional net sales.
+- Home generated the highest category-wise gross profit.
+
+8. CONCLUSION
+The analysis provides insights into retail profitability,
+monthly performance, regional performance and product
+category performance. The results can support
+data-driven business decisions.

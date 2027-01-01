@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,483 accepted records,483 accepted records,PASS,Accepted dataset record count
+T02,Missing or empty input,0 records,0 records,PASS,Empty dataset check
+T03,Constraint violation,Negative quantity detected,Detected,PASS,Negative quantity test
